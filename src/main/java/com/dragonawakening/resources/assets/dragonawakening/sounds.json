@@ -1,0 +1,92 @@
+{
+  "dragon_transform": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.ender_dragon.growl",
+        "pitch": 0.9,
+        "stream": false
+      }
+    ]
+  },
+  "dragon_detransform": {
+    "sounds": [
+      {
+        "name": "minecraft:block.beacon.deactivate",
+        "pitch": 1.1,
+        "stream": false
+      }
+    ]
+  },
+  "dragon_roar": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.ender_dragon.growl",
+        "pitch": 0.75,
+        "stream": false
+      }
+    ]
+  },
+  "heatwave_beam": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.blaze.shoot",
+        "pitch": 0.7,
+        "stream": false
+      }
+    ]
+  },
+  "infernal_pincer": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.player.attack.sweep",
+        "pitch": 0.8,
+        "stream": false
+      }
+    ]
+  },
+  "scorching_downfall": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.generic.explode",
+        "pitch": 0.75,
+        "stream": false
+      }
+    ]
+  },
+  "draconic_soar": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.ender_dragon.flap",
+        "pitch": 1.15,
+        "stream": false
+      }
+    ]
+  },
+  "soru_step": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.enderman.teleport",
+        "pitch": 1.4,
+        "stream": false
+      }
+    ]
+  },
+  "haki_activate": {
+    "sounds": [
+      {
+        "name": "minecraft:block.anvil.land",
+        "pitch": 0.65,
+        "stream": false
+      }
+    ]
+  },
+  "observation_dodge": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.player.attack.nodamage",
+        "pitch": 1.5,
+        "stream": false
+      }
+    ]
+  }
+}
